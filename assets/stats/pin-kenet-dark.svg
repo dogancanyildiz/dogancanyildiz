@@ -13,7 +13,7 @@
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
-            fill: #007041;
+            fill: #4fcc8d;
             animation: fadeInAnimation 0.8s ease-in-out forwards;
           }
           @supports(-moz-appearance: auto) {
@@ -21,9 +21,9 @@
             .header { font-size: 15.5px; }
           }
           
-    .description { font: 400 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #1f2428 }
-    .gray { font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #1f2428 }
-    .icon { fill: #007041 }
+    .description { font: 400 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #c9ced4 }
+    .gray { font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #c9ced4 }
+    .icon { fill: #4fcc8d }
     .badge { font: 600 11px 'Segoe UI', Ubuntu, Sans-Serif; }
     .badge rect { opacity: 0.2 }
   
@@ -60,7 +60,7 @@
           height="99%"
           stroke="#e4e2e2"
           width="399"
-          fill="#f9fafb"
+          fill="#0a0c0f"
           stroke-opacity="0"
         />
 
@@ -87,7 +87,7 @@
         y="0"
         class="header"
         data-testid="header"
-      >gpa</text>
+      >kenet</text>
     </g>
       </g>
     
@@ -100,14 +100,14 @@
     
 
     <text class="description" x="25" y="-5">
-      <tspan dy="1.2em" x="25">Modern ve kullan&#305;c&#305; dostu not hesaplama</tspan><tspan dy="1.2em" x="25">uygulamas&#305;. K&#305;sa s&#305;nav, vize ve final</tspan><tspan dy="1.2em" x="25">notlar&#305;n&#305;z&#305; hesaplay&#305;n, derslerinizi...</tspan>
+      <tspan dy="1.2em" x="25">Kenet: ki&#351;iler, konumlar ve olaylar</tspan><tspan dy="1.2em" x="25">etraf&#305;nda d&#246;nen ki&#351;isel g&#252;nl&#252;k</tspan><tspan dy="1.2em" x="25">uygulamas&#305; (iPhone ve Mac). Veriler...</tspan>
     </text>
 
     <g transform="translate(30, 75)">
       <g transform="translate(0, 0)">
     <g data-testid="primary-lang">
-      <circle data-testid="lang-color" cx="0" cy="-5" r="6" fill="#3178c6" />
-      <text data-testid="lang-name" class="gray" x="15">TypeScript</text>
+      <circle data-testid="lang-color" cx="0" cy="-5" r="6" fill="#F05138" />
+      <text data-testid="lang-name" class="gray" x="15">Swift</text>
     </g>
     </g>
     </g>

@@ -49,7 +49,7 @@ jobs:
               "${BASE}/api?username=${USER}&show_icons=true&count_private=true&${opts}"
             fetch "assets/stats/top-langs-${theme}.svg" \
               "${BASE}/api/top-langs/?username=${USER}&layout=compact&count_private=true&${opts}"
-            for repo in dogancanyildiz.com wikonya bilet-satin-alma gpa; do
+            for repo in kenet herdr-agent-hq dogancanyildiz.com wikonya; do
               fetch "assets/stats/pin-${repo}-${theme}.svg" \
                 "${BASE}/api/pin/?username=${USER}&repo=${repo}&${opts}"
             done
