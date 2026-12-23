@@ -10,7 +10,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img src="./assets/hero-dark.svg" alt="Doğan Can YILDIZ, Full Stack Web Developer and DevOps Engineer" width="100%" />
+  <img src="./assets/hero-dark.svg" alt="Doğan Can YILDIZ, Founder at Dravcore, Full Stack and AI Product Engineer" width="100%" />
 </picture>
 
 <p align="center">
@@ -30,16 +30,18 @@
 
 ## About
 
-I write web applications and I run the Linux servers they live on. Full Stack developer at **BerrSoft** since November 2024, where I have shipped five production applications on my own, from the first architecture call to the bug that turns up after launch. Studying Mathematics and Computer Science at Necmettin Erbakan University alongside the job.
+I build web and Apple apps, and I run the Linux servers the web ones live on. I founded **Dravcore**, my software studio, in August 2025, and I am building [**Kenet**](https://www.kenet.app/en), a journal for iPhone, iPad and Mac, and **Dravcore Mail**. I have also been a Full Stack developer at **BerrSoft** since November 2024, where I have shipped five production applications on my own, from the first architecture call to the bug that turns up after launch. Studying Mathematics and Computer Science at Necmettin Erbakan University alongside the work.
+
+AI agents write code with me, and the checkpoints are my job. On Kenet that means protected branches, mandatory CI, a written decision log and an independent review for every change that carries logic. [Herdr Agent HQ](https://github.com/dogancanyildiz/herdr-agent-hq) came out of the same routine: it shows which agent is working and which one is waiting for my permission.
 
 Networking and security are part of how I build, not a product I sell: I test my own code, and what a penetration test turned up on the ticketing app went straight back into input validation, session handling and a non-root container.
 
 | | |
 |:--|:--|
-| **Now** | Full Stack at BerrSoft · taking on corporate websites and Next.js applications as freelance work |
-| **Stack** | Next.js · React · Node.js · Express · PostgreSQL · MongoDB · Docker · Coolify · Traefik · Cloudflare · Linux |
+| **Now** | Founder of Dravcore · Full Stack at BerrSoft · taking on corporate websites and Next.js applications as freelance work |
+| **Stack** | Swift · SwiftUI · TypeScript · Next.js · React · Node.js · Express · Rust · PostgreSQL · MongoDB · Docker · Coolify · Traefik · Cloudflare · Linux |
 | **Also** | C# / ASP.NET MVC · PHP · GitHub Actions · Cisco networking (CCNA track) · CAPT |
-| **Community** | GDG Konya organizer for two years, GDG Cloud Konya core team |
+| **Community** | GDG Konya organizer from 2023 to 2025, GDG Cloud Konya core team in 2025 |
 | **Contact** | [me@dogancanyildiz.com](mailto:me@dogancanyildiz.com) · [WhatsApp](https://wa.me/905318739400) |
 
 <picture>
@@ -52,18 +54,32 @@ Networking and security are part of how I build, not a product I sell: I test my
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cnextjs%2Creact%2Cnodejs%2Cexpress%2Ctailwind%2Cpostgres%2Cmongodb%2Cdocker%2Clinux%2Cgithubactions%2Ccloudflare%2Cgit%2Ccs%2Cdotnet%2Cphp&theme=dark&perline=8" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cnextjs%2Creact%2Cnodejs%2Cexpress%2Ctailwind%2Cpostgres%2Cmongodb%2Cdocker%2Clinux%2Cgithubactions%2Ccloudflare%2Cgit%2Ccs%2Cdotnet%2Cphp&theme=light&perline=8" />
-    <img src="https://skillicons.dev/icons?i=ts%2Cnextjs%2Creact%2Cnodejs%2Cexpress%2Ctailwind%2Cpostgres%2Cmongodb%2Cdocker%2Clinux%2Cgithubactions%2Ccloudflare%2Cgit%2Ccs%2Cdotnet%2Cphp&theme=dark&perline=8" alt="TypeScript, Next.js, React, Node.js, Express, Tailwind, PostgreSQL, MongoDB, Docker, Linux, GitHub Actions, Cloudflare, Git, C#, .NET, PHP" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=swift%2Cts%2Cnextjs%2Creact%2Cnodejs%2Cexpress%2Crust%2Ctailwind%2Cpostgres%2Cmongodb%2Cdocker%2Clinux%2Cgithubactions%2Ccloudflare%2Cgit%2Ccs%2Cdotnet%2Cphp&theme=dark&perline=9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=swift%2Cts%2Cnextjs%2Creact%2Cnodejs%2Cexpress%2Crust%2Ctailwind%2Cpostgres%2Cmongodb%2Cdocker%2Clinux%2Cgithubactions%2Ccloudflare%2Cgit%2Ccs%2Cdotnet%2Cphp&theme=light&perline=9" />
+    <img src="https://skillicons.dev/icons?i=swift%2Cts%2Cnextjs%2Creact%2Cnodejs%2Cexpress%2Crust%2Ctailwind%2Cpostgres%2Cmongodb%2Cdocker%2Clinux%2Cgithubactions%2Ccloudflare%2Cgit%2Ccs%2Cdotnet%2Cphp&theme=dark&perline=9" alt="Swift, TypeScript, Next.js, React, Node.js, Express, Rust, Tailwind, PostgreSQL, MongoDB, Docker, Linux, GitHub Actions, Cloudflare, Git, C#, .NET, PHP" />
   </picture>
 </p>
 
-<p align="center"><code>Coolify</code> · <code>Traefik</code> · <code>Hetzner</code> · <code>Uptime Kuma</code> · <code>Umami</code> · <code>Mailcow</code> · <code>Velite MDX</code> · <code>Vitest</code></p>
+<p align="center"><code>SwiftUI</code> · <code>Three.js</code> · <code>Coolify</code> · <code>Traefik</code> · <code>Hetzner</code> · <code>Uptime Kuma</code> · <code>Umami</code> · <code>Mailcow</code> · <code>Velite MDX</code> · <code>Vitest</code></p>
 
 ## Selected work
 
-The site itself is the reference project: Next.js 16 App Router, Turkish and English, Docker image built by GitHub Actions and deployed to my own Hetzner box through Coolify behind Traefik and Cloudflare. Every decision is written down in the repo's `docs/`.
-
+<p align="center">
+  <a href="https://github.com/dogancanyildiz/kenet">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/stats/pin-kenet-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/stats/pin-kenet-light.svg" />
+      <img src="./assets/stats/pin-kenet-dark.svg" alt="kenet" />
+    </picture>
+  </a>
+  <a href="https://github.com/dogancanyildiz/herdr-agent-hq">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/stats/pin-herdr-agent-hq-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/stats/pin-herdr-agent-hq-light.svg" />
+      <img src="./assets/stats/pin-herdr-agent-hq-dark.svg" alt="herdr-agent-hq" />
+    </picture>
+  </a>
+</p>
 <p align="center">
   <a href="https://github.com/dogancanyildiz/dogancanyildiz.com">
     <picture>
@@ -80,31 +96,20 @@ The site itself is the reference project: Next.js 16 App Router, Turkish and Eng
     </picture>
   </a>
 </p>
-<p align="center">
-  <a href="https://github.com/dogancanyildiz/bilet-satin-alma">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/stats/pin-bilet-satin-alma-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/stats/pin-bilet-satin-alma-light.svg" />
-      <img src="./assets/stats/pin-bilet-satin-alma-dark.svg" alt="bilet-satin-alma" />
-    </picture>
-  </a>
-  <a href="https://github.com/dogancanyildiz/gpa">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/stats/pin-gpa-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/stats/pin-gpa-light.svg" />
-      <img src="./assets/stats/pin-gpa-dark.svg" alt="gpa" />
-    </picture>
-  </a>
-</p>
 
 | Project | What it is | Links |
 |:--|:--|:--|
+| **Kenet** | A journal that links short entries to people, places and time. SwiftUI, plain Markdown files, no account; free on the App Store for iPhone and iPad | [live](https://www.kenet.app/en) · [repo](https://github.com/dogancanyildiz/kenet) · [case study](https://www.dogancanyildiz.com/en/projects/kenet) |
+| **İkonia** | A 3D world in the browser for exploring Konya by car: 61 places, every model and sound generated in code | [live](https://ikonia.dravcore.com) · [case study](https://www.dogancanyildiz.com/en/projects/ikonia) |
 | **Köklü Hukuk** | Law firm website: Next.js, self-hosted, delivered end to end | [live](https://www.kokluhukuk.com) · [case study](https://www.dogancanyildiz.com/en/projects/koklu-hukuk) |
-| **Cargo Pilot** | Logistics operations app for a Divizyon team | [live](https://cargopilot.divizyon.org) · [case study](https://www.dogancanyildiz.com/en/projects/cargo-pilot) |
-| **Wikonya** | A living knowledge base built by university students in Konya | [live](https://wikonya.vercel.app) · [repo](https://github.com/dogancanyildiz/wikonya) |
+| **Herdr Agent HQ** | Open source Herdr mod that seats parallel coding agents in a pixel-art office, with quota, token and machine dashboards | [repo](https://github.com/dogancanyildiz/herdr-agent-hq) · [case study](https://www.dogancanyildiz.com/en/projects/herdr-agent-hq) |
+| **Stack Cargo** | Load planning with a Rust placement engine and a 3D view of the vehicle; started at Divizyon as Cargo Pilot, open to try with a demo account | [live](https://stackcargo.dravcore.com) · [case study](https://www.dogancanyildiz.com/en/projects/cargo-pilot) |
 | **Ticket purchasing system** | PHP, SQLite and Docker; the app I later penetration tested and hardened | [repo](https://github.com/dogancanyildiz/bilet-satin-alma) · [case study](https://www.dogancanyildiz.com/en/projects/ticket-purchasing-system) |
+| **Wikonya** | An open source platform for students in Konya; I wrote the frontend | [live](https://wikonya.vercel.app) · [repo](https://github.com/dogancanyildiz/wikonya) · [case study](https://www.dogancanyildiz.com/en/projects/wikonya) |
 
-All six case studies: [dogancanyildiz.com/en/projects](https://www.dogancanyildiz.com/en/projects)
+My own site is the reference for how I ship: Next.js 16 App Router, Turkish and English, every change checked by GitHub Actions, then built into a Docker image and put live by Coolify on my own Hetzner box, behind Traefik and Cloudflare. Every decision is written down in the repo's `docs/`.
+
+All eight case studies: [dogancanyildiz.com/en/projects](https://www.dogancanyildiz.com/en/projects)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
