@@ -100,7 +100,7 @@
     
 
     <text class="description" x="25" y="-5">
-      <tspan dy="1.2em" x="25">Kenet: ki&#351;iler, konumlar ve olaylar</tspan><tspan dy="1.2em" x="25">etraf&#305;nda d&#246;nen ki&#351;isel g&#252;nl&#252;k</tspan><tspan dy="1.2em" x="25">uygulamas&#305; (iPhone ve Mac). Veriler...</tspan>
+      <tspan dy="1.2em" x="25">Kenet: ki&#351;iler, konumlar ve olaylar etraf&#305;nda</tspan><tspan dy="1.2em" x="25">d&#246;nen ki&#351;isel g&#252;nl&#252;k uygulamas&#305;</tspan><tspan dy="1.2em" x="25">(iPhone ve Mac). Veriler Obsidian uyumlu Markdown...</tspan>
     </text>
 
     <g transform="translate(30, 75)">

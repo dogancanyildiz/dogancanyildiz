@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Do&#287;an Can YILDIZ's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 15, Total Commits  (last year) : 2258, Total PRs: 1131, Total Issues: 61, Contributed to (last year): 5</desc>
+        <desc id="descId">Total Stars Earned: 16, Total Commits  (last year) : 2331, Total PRs: 1220, Total Issues: 61, Contributed to (last year): 7</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 71.4625766852517;
+        stroke-dashoffset: 70.38350029766752;
       }
     }
   
@@ -162,7 +162,7 @@
         x="219.01"
         y="12.5"
         data-testid="stars"
-      >15</text>
+      >16</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
@@ -192,7 +192,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs"
-      >1.1k</text>
+      >1.2k</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -222,7 +222,7 @@
         x="219.01"
         y="12.5"
         data-testid="contribs"
-      >5</text>
+      >7</text>
     </g>
   </g>
     </svg>

@@ -100,7 +100,7 @@
     
 
     <text class="description" x="25" y="-5">
-      <tspan dy="1.2em" x="25">A pixel-art office and dashboards for</tspan><tspan dy="1.2em" x="25">coding agents in the Herdr desktop app:</tspan><tspan dy="1.2em" x="25">quotas, tokens, savings, skills, machines;...</tspan>
+      <tspan dy="1.2em" x="25">A pixel-art office and dashboards for coding agents in the</tspan><tspan dy="1.2em" x="25">Herdr desktop app: quotas, tokens, savings, skills,</tspan><tspan dy="1.2em" x="25">machines; English and Turkish, voice prompt.</tspan>
     </text>
 
     <g transform="translate(30, 75)">
@@ -109,7 +109,7 @@
       <circle data-testid="lang-color" cx="0" cy="-5" r="6" fill="#f1e05a" />
       <text data-testid="lang-name" class="gray" x="15">JavaScript</text>
     </g>
-    </g><g transform="translate(82.24375, 0)"><g transform="translate(0, 0)">
+    </g><g transform="translate(80.93125, 0)"><g transform="translate(0, 0)">
       <svg
         class="icon"
         y="-12"
