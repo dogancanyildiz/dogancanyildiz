@@ -30,7 +30,7 @@
 
 ## About
 
-I build web and Apple apps, and I run the Linux servers the web ones live on. I founded **Dravcore**, my software studio, in August 2025, and I am building [**Kenet**](https://www.kenet.app/en), a journal for iPhone, iPad and Mac, and **Dravcore Mail**. I have also been a Full Stack developer at **BerrSoft** since November 2024, where I have shipped five production applications on my own, from the first architecture call to the bug that turns up after launch. Studying Mathematics and Computer Science at Necmettin Erbakan University alongside the work.
+I build web and Apple apps, and I run the Linux servers the web ones live on. I founded **Dravcore**, my software studio, in August 2025, and I am building [**Kenet**](https://www.kenet.app/en), a journal for iPhone, iPad and Mac, and **Dravcore Mail**. From November 2024 to June 2026 I was a Full Stack developer at **BerrSoft**, where I shipped five production applications on my own, from the first architecture call to the bug that turns up after launch. Studying Mathematics and Computer Science at Necmettin Erbakan University alongside the work.
 
 AI agents write code with me, and the checkpoints are my job. On Kenet that means protected branches, mandatory CI, a written decision log and an independent review for every change that carries logic. [Herdr Agent HQ](https://github.com/dogancanyildiz/herdr-agent-hq) came out of the same routine: it shows which agent is working and which one is waiting for my permission.
 
@@ -38,7 +38,7 @@ Networking and security are part of how I build, not a product I sell: I test my
 
 | | |
 |:--|:--|
-| **Now** | Founder of Dravcore · Full Stack at BerrSoft · taking on corporate websites and Next.js applications as freelance work |
+| **Now** | Founder of Dravcore · Full Stack & AI Product Engineer · taking on corporate websites and Next.js applications as freelance work |
 | **Stack** | Swift · SwiftUI · TypeScript · Next.js · React · Node.js · Express · Rust · PostgreSQL · MongoDB · Docker · Coolify · Traefik · Cloudflare · Linux |
 | **Also** | C# / ASP.NET MVC · PHP · GitHub Actions · Cisco networking (CCNA track) · CAPT |
 | **Community** | GDG Konya organizer from 2023 to 2025, GDG Cloud Konya core team in 2025 |
